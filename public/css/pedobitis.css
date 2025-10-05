@@ -1,0 +1,120 @@
+.last {
+    position: relative;
+    width: 100vw;
+    /* tüm ekran genişliği */
+    height: 100vh;
+    /* tüm ekran yüksekliği */
+    overflow: hidden;
+}
+
+.last img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* kırpmadan tüm ekranı doldurur */
+    z-index: 1;
+}
+
+.last .overlay-text p {
+    position: absolute;
+    font-size: 1.2rem;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    color: rgb(19, 50, 67);
+    text-align: center;
+    z-index: 2;
+    font-family: "Gloria Hallelujah", cursive;
+    padding: 0 20px;
+}
+
+
+
+.last .overlay-text h2 {
+    position: absolute;
+    font-size: 1.1rem;
+    top: 35%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    color: rgb(125, 207, 255);
+    text-align: center;
+    z-index: 2;
+    text-shadow: 0 2px 6px rgba(183, 204, 209, 0.7);
+    padding: 0 20px;
+    font-family: "Gloria Hallelujah", cursive;
+}
+
+
+
+
+
+
+
+
+
+.endodontip-text {
+    position: relative;
+    flex: 1;
+    /* kalan alanı kaplar */
+    max-width: 1020px;
+    font-size: 18px;
+    /* paragraf yazı boyutu */
+    line-height: 1.6;
+    /* satır aralığı */
+    left: 20px;
+}
+
+
+.endodontip-text h5 {
+    font-family: "Gloria Hallelujah", cursive;
+    color: #6a90ab;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.endodontip-text h2 {
+    font-family: "Gloria Hallelujah", cursive;
+    color: #407499;
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.endodontip-text h3 {
+    font-family: "Gloria Hallelujah", cursive;
+    color: #407499;
+    font-size: 24px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.endodontip-text p {
+    font-family: "Pangolin", cursive;
+
+}
+
+
+.endodontip-text h5,
+.endodontip-text h2,
+.endodontip-text h3,
+.endodontip-text p {
+    margin-bottom: 15px;
+}
+
+
+@media (max-width: 900px) {
+    .endodontivideo-container {
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    .video-area,
+    .endodontip-text {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
